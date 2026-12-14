@@ -10,7 +10,7 @@ select
   'Hi, I''m Om Jasoliya. I am an Information Technology student passionate about software development, problem-solving, full-stack development, and AI-powered applications. I enjoy building practical applications that solve real-world problems and continuously improving my technical skills.',
   'I am an Information Technology student with a strong interest in building software that is useful in the real world. My work spans full-stack web development, data structures and algorithms, artificial intelligence and machine learning, and system design. I like taking an idea from a rough problem statement to a working application, and I use competitive problem solving to keep my fundamentals sharp.',
   'omjasoliya21@gmail.com',
-  'https://linkedin.com/in/om-jasoliya',
+  'https://www.linkedin.com/in/om-jasoliya-2b4596348',
   'https://github.com/omjasoliya2166',
   'omjasoliya21'
 where not exists (select 1 from public.profiles);
