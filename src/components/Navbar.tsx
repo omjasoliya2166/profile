@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
-import { Download, Menu, Moon, Sun, X } from 'lucide-react'
+import { Download, LayoutDashboard, Menu, Moon, Sun, X } from 'lucide-react'
 import { usePortfolio } from '../context/PortfolioContext'
 import { useTheme } from '../context/ThemeContext'
 import { publicUrl } from '../lib/storage'
@@ -85,6 +85,9 @@ export function Navbar() {
               Download resume
             </LinkButton>
           )}
+          <LinkButton href="/admin" small variant="ghost" className="hidden sm:inline-flex" icon={<LayoutDashboard className="h-3.5 w-3.5" />}>
+            Manage
+          </LinkButton>
           <button onClick={() => setOpen((o) => !o)} aria-expanded={open} aria-controls="mobile-nav" aria-label={open ? 'Close menu' : 'Open menu'} className="grid h-9 w-9 place-items-center rounded-full border border-line lg:hidden">
             {open ? <X className="h-4 w-4" /> : <Menu className="h-4 w-4" />}
           </button>
@@ -102,6 +105,11 @@ export function Navbar() {
                   </a>
                 </li>
               ))}
+              <li className="pt-4">
+                <LinkButton href="/admin" className="w-full" icon={<LayoutDashboard className="h-4 w-4" />}>
+                  Manage portfolio
+                </LinkButton>
+              </li>
               {resume && (
                 <li className="pt-4">
                   <LinkButton href={resume} className="w-full" icon={<Download className="h-4 w-4" />}>
